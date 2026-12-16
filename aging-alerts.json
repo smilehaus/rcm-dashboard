@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-05T11:48:35.450Z",
+  "generated": "2026-12-16T10:19:32.498Z",
   "offices": {
     "SQ": {
       "oryx": {
@@ -43,7 +43,7 @@
     },
     "NBDA": {
       "oryx": {
-        "overdue": 0,
+        "overdue": 1,
         "priority": 0
       },
       "legacy": {
@@ -73,8 +73,8 @@
     },
     "PF": {
       "oryx": {
-        "overdue": 3,
-        "priority": 0
+        "overdue": 4,
+        "priority": 1
       },
       "legacy": {
         "overdue": 0,
