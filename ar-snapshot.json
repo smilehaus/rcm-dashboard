@@ -94732,8 +94732,8 @@
     {
       "date": "2026-12-16",
       "slot": "PM",
-      "asOf": "12/16/2026, 12:31 PM CT",
-      "generated": "2026-12-16T18:31:46.474Z",
+      "asOf": "12/16/2026, 7:40 PM CT",
+      "generated": "2026-12-17T01:40:29.683Z",
       "offices": {
         "SQ": {
           "outstanding": {
@@ -94816,7 +94816,7 @@
               "total": 3500,
               "taskCount": 1,
               "excludedCount": 0,
-              "asOf": "2026-12-16T09:22:39.073Z"
+              "asOf": "2026-12-17T01:09:53.835Z"
             },
             {
               "label": "HZ Dentrix",
@@ -94829,7 +94829,7 @@
               "total": 83102.59,
               "taskCount": 74,
               "excludedCount": 1,
-              "asOf": "2026-12-16T09:22:39.075Z"
+              "asOf": "2026-12-17T01:09:53.836Z"
             }
           ],
           "lastStatementSent": {
@@ -94921,7 +94921,7 @@
               "total": 0,
               "taskCount": 0,
               "excludedCount": 0,
-              "asOf": "2026-12-16T09:22:39.075Z"
+              "asOf": "2026-12-17T01:09:53.836Z"
             },
             {
               "label": "FS Dentrix",
@@ -94934,7 +94934,7 @@
               "total": 0,
               "taskCount": 0,
               "excludedCount": 0,
-              "asOf": "2026-12-16T09:22:39.075Z"
+              "asOf": "2026-12-17T01:09:53.836Z"
             }
           ],
           "lastStatementSent": {
@@ -94987,7 +94987,7 @@
               "total": 3227,
               "taskCount": 7,
               "excludedCount": 0,
-              "asOf": "2026-12-16T09:22:39.075Z"
+              "asOf": "2026-12-17T01:09:53.836Z"
             }
           ],
           "lastStatementSent": {
@@ -95040,7 +95040,7 @@
               "total": 11282,
               "taskCount": 5,
               "excludedCount": 0,
-              "asOf": "2026-12-16T09:22:39.075Z"
+              "asOf": "2026-12-17T01:09:53.836Z"
             }
           ],
           "lastStatementSent": {
@@ -95093,7 +95093,7 @@
               "total": 19523,
               "taskCount": 19,
               "excludedCount": 0,
-              "asOf": "2026-12-16T09:22:39.076Z"
+              "asOf": "2026-12-17T01:09:53.836Z"
             }
           ],
           "lastStatementSent": {
@@ -95185,7 +95185,7 @@
               "total": 11413,
               "taskCount": 27,
               "excludedCount": 0,
-              "asOf": "2026-12-16T09:22:39.076Z"
+              "asOf": "2026-12-17T01:09:53.836Z"
             }
           ],
           "lastStatementSent": {
