@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:17:46.777Z",
+  "generated": "2026-12-23T18:18:12.078Z",
   "offices": {
     "SQ": {
       "oryx": {
@@ -73,8 +73,8 @@
     },
     "PF": {
       "oryx": {
-        "overdue": 4,
-        "priority": 1
+        "overdue": 5,
+        "priority": 0
       },
       "legacy": {
         "overdue": 0,
